@@ -1,0 +1,89 @@
+:root{
+  --fontColor:white;
+  --primaryColor:rgb(31, 58, 95);
+  --secondaryColor:rgb(3,0,21);
+  --anotherColor:rgb(68,147,255);
+}
+body{
+  margin: 0;
+  padding: 0;
+}
+.container{
+  display: grid;
+  grid-template-columns: 1fr 1.7fr;
+  gap: 10px;
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+.header-main{
+  color: var(--fontColor);
+  box-sizing: border-box;
+  background: var(--secondaryColor);
+}
+.header-aside img{
+  width: 80px;
+  height: 80px;
+  border: 2px solid var(--anotherColor);
+ border-radius: 50%;
+  display: block;
+  margin: 0 auto ;
+  margin-top: 5px;
+}
+.header-main h1,.header-main h2{
+  font-size: 12px;
+  text-align: center;
+}
+.header-content h2{
+  margin: 0;
+  padding: 0;
+}
+h2{
+  font-weight: 500;
+}
+ul{
+  padding: 4px;
+  margin: 10px;
+  margin-top: 0;
+}
+a{
+  color: var(--fontColor);
+  text-decoration: none;
+}
+.header-main li{
+  font-size: 10px;
+  font-weight: 300;
+  margin-top: 10px;
+  padding: 3px;
+}
+p{
+  font-size: 12px;
+}
+p span{
+  font-weight: bold;
+}
+.aside h2{
+  font-weight: bold;
+  text-align: center;
+  font-size:14px;
+  color: var(--primaryColor);
+}
+.header-aside,.header-content{
+  background: transparent;
+  width: 100%;
+  border-bottom: 1px solid var(--anotherColor);
+}
+.section{
+  background: transparent;
+}
+.aside{
+  background: transparent;
+  border-bottom: 1px solid var(--anotherColor);
+  margin-right: 10px;
+}
+@page {
+  size: A4;
+  margin: 10mm;
+}
+@media print{}
