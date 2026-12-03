@@ -5,16 +5,14 @@ if(btnPrint){
     window.print();
   }
 }
-let h2 = document.querySelector("h2");
-  
-h2.textContent = window.location.pathname;
+
 if(switchBtn){
   switchBtn.onclick = function(){
-    if(window.location.pathname == "/index.html"){
+    if (location.pathname.includes("english.html")){
       
-    window.location.href ="english.html";
-    }else{
     window.location.href ="index.html";
+    }else{
+    window.location.href ="english.html";
     
     }
   }
