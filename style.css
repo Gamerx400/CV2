@@ -86,4 +86,16 @@ p span{
   size: A4;
   margin: 10mm;
 }
-@media print{}
+@media print{
+  *{
+    print-color-adjust: exact !important;
+    -moz-print-color-adjust: exact !important;
+    -webkit-print-color-adjust: exact !important;
+  }
+  .header-main,.section{
+    height: 80%;
+  }
+  .container{
+    grid-template-columns: auto auto;
+  }
+}
