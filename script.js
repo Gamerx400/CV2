@@ -5,6 +5,9 @@ if(btnPrint){
     window.print();
   }
 }
+let h2 = document.querySelector("h2");
+  
+h2.textContent = window.location.pathname;
 if(switchBtn){
   switchBtn.onclick = function(){
     if(window.location.pathname == "/index.html"){
